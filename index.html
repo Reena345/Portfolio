@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PhotoFolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-dark sticky-top">
+      <div class="container-fluid">
+        <!-- Mobile Toggle -->
+        <button
+          class="btn text-white d-lg-none"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+        >
+          <i class="bi bi-list fs-2"></i>
+        </button>
+
+        <!-- Logo -->
+        <a class="navbar-brand mx-auto mx-lg-0" href="#">
+          <i class="bi bi-code-slash"></i> PortFolio
+        </a>
+
+        <!-- Desktop Menu -->
+        <ul class="navbar-nav flex-row gap-4 d-none d-lg-flex">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/experience.html">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/projects.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Social Icons Desktop -->
+        <div class="social-icons d-none d-lg-block">
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i
+            ><a
+              href="https://www.linkedin.com/in/reena-naz/"
+              class="bi bi-linkedin"
+            ></a
+          ></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Offcanvas Mobile Menu -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+      <div class="offcanvas-header">
+        <h5 class="navbar-brand offcanvas-title">
+          <i class="bi bi-code-slash"></i> PortFolio
+        </h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/experience.html">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/projects.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Pages/contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Social Icons Mobile -->
+        <div class="social-icons mt-4">
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i
+            ><a
+              href="https://www.linkedin.com/in/reena-naz/"
+              class="bi bi-linkedin"
+            ></a
+          ></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+
+    <section class="py-5 d-flex align-items-center min-vh-100">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-7">
+            <h1 class="text fw-bold display-5">
+              Hi, I'm <span class="text-accent">Reena Naz </span> Professional a
+              <br />
+              Front-End Developer from Khairpur City
+            </h1>
+
+            <p class="text-secondary mt-3 lead">
+              I am a Front-End Developer crafting responsive, modern websites
+              with clean, intuitive, and user-focused designs.
+            </p>
+
+            <a href="#contact" class="btn btn-outline-accent mt-3">
+              AVAILABLE FOR HIRE
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === Portfolio-gallery === -->
+    <main class="site-main">
+      <section class="portfolio-gallery py-4">
+        <div class="container-fluid">
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/1.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/2.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/3.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/4.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/5.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/6.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/7.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/8.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/9.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/10.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/11.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/12.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/13.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/14.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/15.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/16.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/17.jpg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/18.jpeg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/19.jpg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/20.jpg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="gallery-box">
+                <img src="./image/21.jpg" class="img-fluid w-100" alt="" />
+                <div class="gallery-overlay">
+                  <a href="#"><i class="bi bi-arrows-angle-expand"></i></a>
+                  <a href="#"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+
+    <footer id="footer" class="footer">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-12">
+            <div class="copyright">
+              <p>
+                © Copyright
+                <strong class="sitename px-1">Reena Naz</strong>
+                All Rights Reserved
+              </p>
+            </div>
+          </div>
+
+          <!-- Social Icons -->
+          <div class="col-12">
+            <div
+              class="social-links d-flex justify-content-center align-items-center"
+            >
+              <a href="#"><i class="bi bi-twitter-x"></i></a>
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="credits">
+              Designed by
+              <a href="" target="_blank">Reena Naz</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll To Top -->
+    <a href="#" id="scroll-top" class="scroll-top">
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

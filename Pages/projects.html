@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-dark sticky-top">
+      <div class="container-fluid">
+        <!-- Mobile Toggle -->
+        <button
+          class="btn text-white d-lg-none"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+        >
+          <i class="bi bi-list fs-2"></i>
+        </button>
+
+        <!-- Logo -->
+        <a class="navbar-brand mx-auto mx-lg-0" href="#">
+          <i class="bi bi-code-slash"></i> PortFolio
+        </a>
+
+        <!-- Desktop Menu -->
+        <ul class="navbar-nav flex-row gap-4 d-none d-lg-flex">
+          <li class="nav-item">
+            <a class="nav-link active" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/experience.html">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/projects.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Social Icons Desktop -->
+        <div class="social-icons d-none d-lg-block">
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i
+            ><a
+              href="https://www.linkedin.com/in/reena-naz/"
+              class="bi bi-linkedin"
+            ></a
+          ></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Offcanvas Mobile Menu -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+      <div class="offcanvas-header">
+        <h5 class="navbar-brand offcanvas-title">
+          <i class="bi bi-code-slash"></i> PortFolio
+        </h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item">
+            <a class="nav-link active" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/experience.html">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/projects.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Social Icons Mobile -->
+        <div class="social-icons mt-4">
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i
+            ><a
+              href="https://www.linkedin.com/in/reena-naz/"
+              class="bi bi-linkedin"
+            ></a
+          ></i>
+        </div>
+      </div>
+    </div>
+    <!-- Project-Section -->
+
+    <section class="page-title text-center py-5 my-5 text-white">
+      <div class="container">
+        <h1 class="text fw-bold mb-3">Projects</h1>
+        <p class="mb-4">
+          Strong command over frontend technologies with focus on clean UI,
+          responsive design, and performance optimization.
+        </p>
+        <a href="#contact" class="btn btn-outline-accent mt-3">
+          AVAILABLE FOR HIRE
+        </a>
+      </div>
+    </section>
+
+    <nav aria-label="breadcrumb" class="mt-4">
+      <ol class="breadcrumb px-5 py-4 mb-0 bg-dark fw-bolder fs-6">
+        <li class="breadcrumb-item">
+          <a href="../index.html" class="text-success">Home </a>
+        </li>
+        <li class="breadcrumb-item text-light-emphasis">/</li>
+        <li class="breadcrumb-item active text-white" aria-current="page">
+          Projects
+        </li>
+      </ol>
+    </nav>
+    <section id="projects">
+      <div class="container">
+        <h2>My Projects</h2>
+        <p>A showcase of some of my recent work and projects</p>
+
+        <div class="project-wrapper">
+          <!-- 1. Portfolio Website -->
+          <div class="project-card">
+            <img src="../image/project 1.jpg" alt="Portfolio Website" />
+            <div class="project-card-content">
+              <h5>Portfolio Website</h5>
+              <p>
+                A fully responsive personal portfolio website built with HTML,
+                CSS, and JavaScript, showcasing my skills, projects, and contact
+                information.
+              </p>
+              <div class="tech">HTML, CSS, JavaScript</div>
+              <a
+                href="https://project-portfolio-six-mauve.vercel.app/"
+                target="_blank"
+                >View Project</a
+              >
+            </div>
+          </div>
+
+          <!-- 2. E-Commerce Website -->
+          <div class="project-card">
+            <img src="../image/project 2.jpg" alt="Pick Bazar E-commerce" />
+            <div class="project-card-content">
+              <h5>Pick Bazar</h5>
+              <p>
+                An e-commerce web application developed with MUI, allowing users
+                to browse products, manage a shopping cart, and enjoy a smooth
+                shopping experience.
+              </p>
+              <div class="tech">MUI</div>
+              <a
+                href="https://pick-bazar-website-project.vercel.app/"
+                target="_blank"
+                >View Project</a
+              >
+            </div>
+          </div>
+
+          <!-- 3. Task Management App -->
+          <div class="project-card">
+            <img src="../image/project 3.jpg" alt="Task Management App" />
+            <div class="project-card-content">
+              <h5>Task Manager App</h5>
+              <p>
+                A web application to manage daily tasks with API integration and
+                LocalStorage, supporting add, edit, and delete functionality.
+              </p>
+              <div class="tech">API, LocalStorage</div>
+              <a href="https://api-product-part-2.vercel.app/" target="_blank"
+                >View Project</a
+              >
+            </div>
+          </div>
+
+          <!-- 4. Blog Website -->
+          <div class="project-card">
+            <img src="../image/project 4.jpg" alt="Scoop Joy Blog Website" />
+            <div class="project-card-content">
+              <h5>Scoop Joy</h5>
+              <p>
+                A clean and modern blog website for publishing articles and
+                sharing knowledge online with a visually appealing design.
+              </p>
+              <div class="tech">HTML, CSS, JavaScript</div>
+              <a href="https://scoop-joy-taupe.vercel.app/" target="_blank"
+                >View Project</a
+              >
+            </div>
+          </div>
+
+          <!-- 5. Weather App -->
+          <div class="project-card">
+            <img src="../image/project 5.jpg" alt="Weather App" />
+            <div class="project-card-content">
+              <h5>Weather App</h5>
+              <p>
+                A web application to check current weather and forecast using a
+                public API, featuring real-time updates and a user-friendly
+                interface.
+              </p>
+              <div class="tech">HTML, CSS, JavaScript</div>
+              <a
+                href="https://weather-app-hazel-iota-47.vercel.app/"
+                target="_blank"
+                >View Project</a
+              >
+            </div>
+          </div>
+
+          <!-- 6. FreshCart App -->
+          <div class="project-card">
+            <img src="../image/project 6.jpg" alt="FreshCart App" />
+            <div class="project-card-content">
+              <h5>FreshCart App</h5>
+              <p>
+                An interactive web application built with Bootstrap and
+                JavaScript, featuring quiz functionality and a responsive
+                shopping interface.
+              </p>
+              <div class="tech">Bootstrap, JavaScript</div>
+              <a
+                href="https://fresh-cart-website-iota.vercel.app/"
+                target="_blank"
+                >View Project</a
+              >
+            </div>
+          </div>
+
+          <!-- 7. Restaurant Landing Page -->
+          <div class="project-card">
+            <img src="../image/project 7.jpg" alt="Restaurant Landing Page" />
+            <div class="project-card-content">
+              <h5>Restaurant Landing Page</h5>
+              <p>
+                A responsive restaurant website built with HTML, CSS, and
+                JavaScript, including menu, reservation form, and gallery
+                sections.
+              </p>
+              <div class="tech">HTML, CSS, JavaScript</div>
+              <a href="https://meal-landing-page.vercel.app/" target="_blank"
+                >View Project</a
+              >
+            </div>
+          </div>
+
+          <!-- 8. Fitness & Gallery App -->
+          <div class="project-card">
+            <img src="../image/project 8.jpg" alt="Fitness & Gallery App" />
+            <div class="project-card-content">
+              <h5>Fitness & Gallery App</h5>
+              <p>
+                A web app for tracking fitness and displaying gallery content,
+                developed using HTML, CSS, and JavaScript with a responsive
+                design.
+              </p>
+              <div class="tech">HTML, CSS, JavaScript</div>
+              <a href="https://images-gallery-ten.vercel.app/" target="_blank"
+                >View Project</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+
+    <footer id="footer" class="footer">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-12">
+            <div class="copyright">
+              <p>
+                © Copyright
+                <strong class="sitename px-1">Reena Naz</strong>
+                All Rights Reserved
+              </p>
+            </div>
+          </div>
+
+          <!-- Social Icons -->
+          <div class="col-12">
+            <div
+              class="social-links d-flex justify-content-center align-items-center"
+            >
+              <a href="#"><i class="bi bi-twitter-x"></i></a>
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="credits">
+              Designed by
+              <a href="" target="_blank">Reena Naz</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll To Top -->
+    <a href="#" id="scroll-top" class="scroll-top">
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

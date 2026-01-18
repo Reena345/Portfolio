@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-dark sticky-top">
+      <div class="container-fluid">
+        <!-- Mobile Toggle -->
+        <button
+          class="btn text-white d-lg-none"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+        >
+          <i class="bi bi-list fs-2"></i>
+        </button>
+
+        <!-- Logo -->
+        <a class="navbar-brand mx-auto mx-lg-0" href="#">
+          <i class="bi bi-code-slash"></i> PortFolio
+        </a>
+
+        <!-- Desktop Menu -->
+        <ul class="navbar-nav flex-row gap-4 d-none d-lg-flex">
+          <li class="nav-item">
+            <a class="nav-link active" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/experience.html">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/projects.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Social Icons Desktop -->
+        <div class="social-icons d-none d-lg-block">
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i
+            ><a
+              href="https://www.linkedin.com/in/reena-naz/"
+              class="bi bi-linkedin"
+            ></a
+          ></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Offcanvas Mobile Menu -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+      <div class="offcanvas-header">
+        <h5 class="navbar-brand offcanvas-title">
+          <i class="bi bi-code-slash"></i> PortFolio
+        </h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item">
+            <a class="nav-link active" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/experience.html">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/projects.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Pages/contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Social Icons Mobile -->
+        <div class="social-icons mt-4">
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i
+            ><a
+              href="https://www.linkedin.com/in/reena-naz/"
+              class="bi bi-linkedin"
+            ></a
+          ></i>
+        </div>
+      </div>
+    </div>
+
+    <section class="page-title text-center py-5 my-5 text-white">
+      <div class="container">
+        <h1 class="text fw-bold mb-3">Contact Me</h1>
+        <p class="mb-4">
+          Front-End Developer creating responsive and user-friendly websites
+          with HTML, CSS, and JavaScript
+        </p>
+        <a href="#contact" class="btn btn-outline-accent mt-3">
+          AVAILABLE FOR HIRE
+        </a>
+      </div>
+    </section>
+
+    <nav aria-label="breadcrumb" class="mt-4">
+      <ol class="breadcrumb px-5 py-4 mb-0 bg-dark fw-bolder fs-6">
+        <li class="breadcrumb-item">
+          <a href="../index.html" class="text-success">Home </a>
+        </li>
+        <li class="breadcrumb-item text-light-emphasis">/</li>
+        <li class="breadcrumb-item active text-white" aria-current="page">
+          Contact
+        </li>
+      </ol>
+    </nav>
+
+    <section
+      id="contact"
+      class="contact section"
+      style="background-color: #111; color: #fff; padding: 60px 0"
+    >
+      <div class="container">
+        <div class="info-wrap">
+          <div class="row gy-5 text-center">
+            <!-- Location -->
+            <div class="col-lg-4">
+              <div class="info-item d-flex flex-column align-items-center">
+                <div class="icon-circle">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <h3>Location</h3>
+                <p>A108 Adam Street, New York, NY 535022</p>
+              </div>
+            </div>
+
+            <!-- Call -->
+            <div class="col-lg-4">
+              <div class="info-item d-flex flex-column align-items-center">
+                <div class="icon-circle">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <h3>Call</h3>
+                <p>+1 5589 55488 55</p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-lg-4">
+              <div class="info-item d-flex flex-column align-items-center">
+                <div class="icon-circle">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <h3>Email</h3>
+                <p>info@example.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form
+          action="forms/contact.php"
+          method="post"
+          class="php-email-form mt-5"
+        >
+          <div class="row gy-4">
+            <div class="col-md-6">
+              <input type="text" name="name" placeholder="Your Name" required />
+            </div>
+
+            <div class="col-md-6">
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+            </div>
+
+            <div class="col-md-12">
+              <input
+                type="text"
+                name="subject"
+                placeholder="Subject"
+                required
+              />
+            </div>
+
+            <div class="col-md-12">
+              <textarea
+                name="message"
+                rows="6"
+                placeholder="Message"
+                required
+              ></textarea>
+            </div>
+
+            <div class="col-md-12 text-center">
+              <button type="submit">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- footer -->
+
+    <footer id="footer" class="footer">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-12">
+            <div class="copyright">
+              <p>
+                © Copyright
+                <strong class="sitename px-1">Reena Naz</strong>
+                All Rights Reserved
+              </p>
+            </div>
+          </div>
+
+          <!-- Social Icons -->
+          <div class="col-12">
+            <div
+              class="social-links d-flex justify-content-center align-items-center"
+            >
+              <a href="#"><i class="bi bi-twitter-x"></i></a>
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="credits">
+              Designed by
+              <a href="" target="_blank">Reena Naz</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll To Top -->
+    <a href="#" id="scroll-top" class="scroll-top">
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
